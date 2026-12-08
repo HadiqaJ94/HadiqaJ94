@@ -34,5 +34,5 @@ _<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b5e20,100:2e
 
 ## 🌈 find me elsewhere / or want to Hire me ?
 
-💼 [linkedin](https://www.linkedin.com/in/YOUR-LINKEDIN) 
+💼 [linkedin](https://www.linkedin.com/in/hadiqa-javaid/) 
 _
