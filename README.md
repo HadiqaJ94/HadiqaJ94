@@ -15,9 +15,9 @@
 - 🌱 calculating **scope 3 carbon footprints** for one of the world's largest pharma companies
 - 🇪🇺 completed a fully funded **erasmus mundus triple master's** in biological & chemical engineering across 3 countries
 - 📄 published research on **bio-based materials** during my bachelor's
-- 🏎️ built a **RAG copilot for F1 stewards** to support penalty decisions → [f1-stewards-copilot](https://github.com/HadiqaJ94/F1-steward-s-copilot-A-RAG-for-F1-penality-decisions)
-- 👥 predicted **at-risk employees at PwC** from 43,000+ glassdoor reviews → [pwc-employee-risk-prediction](https://github.com/HadiqaJ94/Predicting-employees-satisfaction-through-rating-surveys-of-PwC-using-ML-models)
-- 🛵 built an **end-to-end data toolkit** for a food-delivery business: parsing, BigQuery, NLP, slack bots and a local RAG chatbot → [food-delivery-data-toolkit](https://github.com/HadiqaJ94/albert-hod-101-2026-3)
+- 🏎️ built a **RAG copilot for F1 stewards** to support penalty decisions → [f1-stewards-copilot-RAG](https://github.com/HadiqaJ94/f1-stewards-copilot-RAG)
+- 👥 predicted **at-risk employees at PwC** from 43,000+ glassdoor reviews → [Employees-satisfaction-with-ML-models](https://github.com/HadiqaJ94/Employees-satisfaction-with-ML-models)
+- 🛵 built an **end-to-end data toolkit** for a food-delivery business: parsing, BigQuery, NLP, slack bots and a local RAG chatbot → [food-delivery-data-toolkit](https://github.com/HadiqaJ94/food-delivery-data-toolkit)
 
 ## 🧰 tools i use
 
