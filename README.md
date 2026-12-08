@@ -49,6 +49,6 @@
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-## 🌈 find me elsewhere / or want to Hire me ?
+## 🌈 find me elsewhere / or want to hire me ?
 
 💼 [linkedin](https://www.linkedin.com/in/hadiqa-javaid/)
