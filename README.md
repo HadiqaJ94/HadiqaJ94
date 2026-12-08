@@ -9,7 +9,7 @@
 - 😎 I speak 4 languages : Punjabi, Urdu, English, French
 - 🛠️ Organized science conferences winning €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
 
-## ✨ About me
+## ✨ Open to roles
 
 - 🌍 Open to full time work opportunities in Sustainable AI, Sustainable Tech, Climate Tech & decarbonization data
 
