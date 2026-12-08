@@ -3,17 +3,16 @@
 ## ✨ About me
 
 - 🌍 Turning carbon data into climate action as a **decarbonization data analyst** at [@sanofi](https://github.com/Sanofi-Public)
-- 🏅 Selected as a **european databricks student fellow**
+- 🏅 Selected as a **european databricks student fellow** out of 4000 applicants in EU
 - 🎓 Studying a double master's in **data & AI for sustainability** at [albert school](https://www.albertschool.com) x [mines paris – psl](https://www.minesparis.psl.eu)
 - 🧫 Went from microbiology 🔬 to chemical engineering ⚗️ to data 📊 (yes, really)
-- 🇫🇷 living near paris
 - 😎 I speak 4 languages : Punjabi, Urdu, English, French
 - 🛠️ Organized science conferences winning €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
 
 ## 😎 Cool stuff i've done
 
-- 🌱 Calculating **scope 3 carbon footprints** for one of the world's largest pharma companies
-- 🇪🇺 Completed a fully funded **erasmus mundus triple master's** in biological & chemical engineering across 3 countries
+- 🌱 Calculating **scope 3 carbon footprints** for world's 9th largest and France's largest pharma companies
+- 🇪🇺 Earned a €49,000 worth fully funded **erasmus mundus triple master's** in biological & chemical engineering across 3 EU countries
 - 📄 Published research on **bio-based materials** during my bachelor's
 - 🏎️ Built a **RAG copilot for F1 stewards** to support penalty decisions → [f1-stewards-copilot-RAG](https://github.com/HadiqaJ94/f1-stewards-copilot-RAG)
 - 👥 Predicted **at-risk employees at PwC** from 43,000+ glassdoor reviews → [Employees-satisfaction-with-ML-models](https://github.com/HadiqaJ94/Employees-satisfaction-with-ML-models)
