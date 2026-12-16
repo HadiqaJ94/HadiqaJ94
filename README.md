@@ -7,11 +7,11 @@
 - 🎓 Studying a double master's in **data & AI for sustainability** at [albert school](https://www.albertschool.com) x [mines paris – psl](https://www.minesparis.psl.eu)
 - 🧫 Went from microbiology 🔬 to chemical engineering ⚗️ to data 📊 (yes, really)
 - 😎 I speak 4 languages : Punjabi, Urdu, English, French
-- 🛠️ Organized science conferences winning €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
+- 🛠️ I am the perfect combo of tech + salesy mindeset demonstrated through 2 years in STEM sales role where I organized science conferences bringing €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
 
 ## ✨ Open to roles
 
-- 🌍 Open to full time work opportunities in Sustainable AI, Sustainable Tech, Climate Tech & decarbonization data
+- 🌍 Open to full time work opportunities in Tech Sales, Solutions Engineering, Sustainable AI, Sustainable Tech, Climate Tech & decarbonization data
 
 ## 😎 Cool stuff i've done
 
