@@ -1,13 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b5e20,100:2e7d32&height=120&section=header&text=Hey,%20I'm%20Hadiqa!%20👋&fontSize=50&fontColor=ffffff&fontAlignY=55" width="100%"/>
 
 ## ✨ About me
+- 😎 I speak 4 languages : Punjabi, Urdu, English, French
+- 🛠️ I am the perfect combo of tech + salesy mindeset demonstrated through 2 years in STEM sales role where I organized science conferences bringing €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
 
 - 🌍 Turning carbon data into climate action as a **decarbonization data analyst** at [@sanofi](https://github.com/Sanofi-Public)
 - 🏅 Selected as a **european databricks student fellow** out of 4000 applicants in EU
 - 🎓 Studying a double master's in **data & AI for sustainability** at [albert school](https://www.albertschool.com) x [mines paris – psl](https://www.minesparis.psl.eu)
 - 🧫 Went from microbiology 🔬 to chemical engineering ⚗️ to data 📊 (yes, really)
-- 😎 I speak 4 languages : Punjabi, Urdu, English, French
-- 🛠️ I am the perfect combo of tech + salesy mindeset demonstrated through 2 years in STEM sales role where I organized science conferences bringing €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
+
 
 ## ✨ Open to roles
 
