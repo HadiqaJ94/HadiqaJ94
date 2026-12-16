@@ -2,7 +2,7 @@
 
 ## ✨ About me
 - 😎 I speak 4 languages : Punjabi, Urdu, English, French
-- 🛠️ I am the perfect combo of tech + salesy mindeset demonstrated through 2 years in STEM sales role where I organized science conferences bringing €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
+- 🛠️ I am the perfect combo of tech + salesy mindset demonstrated through 2 years in STEM sales role where I organized science conferences bringing €50,000 in sponsorships across EU, worked in AgriTech and currently in Healthcare/PharmaTech
 
 - 🌍 Turning carbon data into climate action as a **decarbonization data analyst** at [@sanofi](https://github.com/Sanofi-Public)
 - 🏅 Selected as a **european databricks student fellow** out of 4000 applicants in EU
@@ -12,7 +12,7 @@
 
 ## ✨ Open to roles
 
-- 🌍 Open to full time work opportunities in Tech Sales, Solutions Engineering, Sustainable AI, Sustainable Tech, Climate Tech & decarbonization data
+- 🌍 Open to full time work opportunities in Tech Sales, Cloud & AI sales, Solutions Engineering, Sustainable AI, Sustainable Tech, Climate Tech & decarbonization data
 
 ## 😎 Cool stuff i've done
 
